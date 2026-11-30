@@ -1,0 +1,8 @@
+---
+- name: Facts timing
+  hosts: web1
+  gather_facts: false
+  tasks:
+    - name: Print constant message
+      ansible.builtin.debug:
+        msg: "constant message"

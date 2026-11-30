@@ -1,0 +1,10 @@
+---
+- name: Render PostgreSQL memory config
+  hosts: web1
+  gather_facts: true
+  tasks:
+    - name: Create pg-memory.conf
+      ansible.builtin.template:
+        src: templates/pg-memory.conf.j2
+        dest: /tmp/pg-memory.conf
+        mode: "0644"
